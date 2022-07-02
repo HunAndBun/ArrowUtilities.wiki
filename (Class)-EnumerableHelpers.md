@@ -44,7 +44,7 @@ TileBase[] tileArray = EnumerableHelpers.GetPreFilledArray<TileBase>(100, myTile
 ```
 
 ### Basic Character Arrays
-The following are a number of simple methods that run .ToCharArray on a string of characters to give preset groups. These can be called directly, but the main purpose of their existence is for the [RNG class variants that will return a random character from those arrays].(https://github.com/HunAndBun/ArrowUtilities/wiki/(Class)-RNG)
+The following are a number of simple methods that run .ToCharArray on a string of characters to give preset groups. These can be called directly, but the main purpose of their existence is for the [RNG class variants that will return a random character from those arrays](https://github.com/HunAndBun/ArrowUtilities/wiki/(Class)-RNG).
 
 #### GetAlphabet()
 Returns a Char[] of `A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, and Z`.
