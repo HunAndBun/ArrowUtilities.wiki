@@ -1,4 +1,8 @@
 ## Index
+### Info:
+* [Home](https://github.com/HunAndBun/ArrowUtilities/wiki)
+* [About](http://github.com/HunAndBun/ArrowUtilities/wiki/About)
+
 ### Namespaces:
 
 <details>
