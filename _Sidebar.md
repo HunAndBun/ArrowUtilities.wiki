@@ -27,8 +27,8 @@
 <details>
     <summary><a href="https://github.com/HunAndBun/ArrowUtilities/wiki/Serialization">Serialization</a></summary> <!-- Next line MUST be empty! -->
 
-  * [SerializedVectorStructs](https://github.com/HunAndBun/ArrowUtilities/wiki/(Class)-SerializedVectorStructs)
-  * [SerializedVectorHelpers](https://github.com/HunAndBun/ArrowUtilities/wiki/(Class)-SerializedVectorHelpers)
+  * [SerializableVectorStructs](https://github.com/HunAndBun/ArrowUtilities/wiki/(Struct)-SerializableVectorStructs)
+  * [SerializableVectorHelpers](https://github.com/HunAndBun/ArrowUtilities/wiki/(Class)-SerializableVectorHelpers)
 </details> <!-- Next line MUST be empty! -->
 
 <details>
