@@ -1,5 +1,5 @@
 ## About:
-'Mathematics' is a namespace used to house functions that primarily deal with numbers, randomization, and sorting. 
+`Mathematics` is a namespace used to house functions that primarily deal with numbers, randomization, and sorting. 
 
 ## Classes: 
 [EnumerableHelpers](https://github.com/HunAndBun/ArrowUtilities/wiki/(Class)-EnumerableHelpers) - A class that facilitates extension methods and other various actions regarding Enumerables.
