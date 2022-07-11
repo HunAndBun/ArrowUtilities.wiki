@@ -1,5 +1,5 @@
 ## About:
-'Editor' is one of two namespaces in which tools that serve no purpose in builds reside. The other is 'Optimization'. 'Editor' is used to contain tools that assist in debugging, or in the alteration of scenes and inspector entries. 
+`Editor` is one of two namespaces in which tools that serve no purpose in builds reside. The other is 'Optimization'. 'Editor' is used to contain tools that assist in debugging, or in the alteration of scenes and inspector entries. 
 
 ## Classes:
 
