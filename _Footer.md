@@ -1,2 +1,2 @@
-## **➳➳ [🏠 Home](https://github.com/HunAndBun/ArrowUtilities/wiki)  [📕 About](http://github.com/HunAndBun/ArrowUtilities/wiki/About) ➳➳**
+## **➳ [🏠 Home](https://github.com/HunAndBun/ArrowUtilities/wiki)  [📕 About](http://github.com/HunAndBun/ArrowUtilities/wiki/About) [🔧 Installation](http://github.com/HunAndBun/ArrowUtilities/wiki/Installation) ➳**
 Arrow Utilities - Copyright (c) 2022 Hun & Bun
