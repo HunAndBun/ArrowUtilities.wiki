@@ -2,6 +2,7 @@
 
 [🏠 Home](https://github.com/HunAndBun/ArrowUtilities/wiki)
 <br/>[📕 About](http://github.com/HunAndBun/ArrowUtilities/wiki/About)
+<br/>[🔧 Installation](http://github.com/HunAndBun/ArrowUtilities/wiki/Installation)
 
 ### Namespaces:
 
